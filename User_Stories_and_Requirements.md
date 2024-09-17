@@ -77,7 +77,7 @@ This document outlines the user stories and requirements for the **DevRank** pro
 
 - **Registration and Authentication**
   - Developers must be able to register using their email and create a secure password.
-  - Implement OAuth2 for social media logins (optional).
+  - Implement OAuth2 for social media logins.
   
 - **Profile Creation and Management**
   - Developers must be able to create and update profiles with personal information, skills, experience, and portfolio links.
