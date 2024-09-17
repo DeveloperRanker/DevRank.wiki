@@ -150,7 +150,3 @@ This document outlines the user stories and requirements for the **DevRank** pro
 - **Compliance**
   - Ensure compliance with relevant data protection regulations (e.g., GDPR, CCPA) to protect user privacy.
 
----
-
-*This document is intended to guide the development process of DevRank, ensuring that the platform meets the needs of its users while maintaining high standards of quality and performance. Regular updates and refinements to these user stories and requirements are encouraged as the project evolves.*
-
