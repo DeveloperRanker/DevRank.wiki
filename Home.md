@@ -6,7 +6,7 @@ Welcome to the **DevRank** Wiki! This wiki serves as the central hub for all doc
 
 - [Project Overview](#project-overview)
 - [User Stories and Requirements](User_Stories_and_Requirements)
-- [Architecture](#architecture)
+- [Architecture](Architecture)
 - [Setup and Installation](#setup-and-installation)
 - [API Documentation](#api-documentation)
 - [Contribution Guidelines](#contribution-guidelines)
