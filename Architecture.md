@@ -1,7 +1,3 @@
-Based on the information you provided, here’s a draft of the **Architecture** page for your DevRank GitHub Wiki:
-
----
-
 # Architecture
 
 This document outlines the architecture of the **DevRank** platform. It provides an overview of the system's components, how they interact, and the technologies used to build the platform.
