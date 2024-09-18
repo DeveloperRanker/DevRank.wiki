@@ -22,7 +22,7 @@ If you're new to DevRank and want to get involved, start with our [Getting Start
 
 ## Contribution
 
-We welcome contributions from the community! Please refer to our [Contribution Guidelines](Contribution_Guidelines) to learn how you can contribute to DevRank.
+We welcome contributions from the community! Please refer to our [Contribution Guidelines](Contribution-Guidelines) to learn how you can contribute to DevRank.
 
 ## Contact Information
 
