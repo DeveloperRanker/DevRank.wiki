@@ -18,7 +18,7 @@ DevRank is a platform designed to rank software developers who are openly search
 
 ## Getting Started
 
-If you're new to DevRank and want to get involved, start with our [Getting Started](Setup_and_Installation) guide to set up the project locally.
+If you're new to DevRank and want to get involved, start with our [Getting Started](Setup-And-Installation) guide to set up the project locally.
 
 ## Contribution
 
