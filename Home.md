@@ -16,14 +16,6 @@ Welcome to the **DevRank** Wiki! This wiki serves as the central hub for all doc
 
 DevRank is a platform designed to rank software developers who are openly searching for job opportunities. By leveraging verified educational achievements, certifications, and completed evaluations, DevRank provides a transparent and merit-based ranking system. This enables developers to showcase their skills effectively and helps employers find the best candidates based on specific criteria.
 
-## Quick Links
-
-- [User Stories and Requirements](User_Stories_and_Requirements)
-- [Getting Started](Setup_and_Installation)
-- [API Documentation](API_Documentation)
-- [Contribution Guidelines](Contribution_Guidelines)
-- [Contact](Contact_Information)
-
 ## Getting Started
 
 If you're new to DevRank and want to get involved, start with our [Getting Started](Setup_and_Installation) guide to set up the project locally.
