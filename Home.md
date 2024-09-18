@@ -9,7 +9,7 @@ Welcome to the **DevRank** Wiki! This wiki serves as the central hub for all doc
 - [Architecture](Architecture)
 - [Setup and Installation](Setup-And-Installation)
 - [API Documentation](API-Documentation)
-- [Contribution Guidelines](#contribution-guidelines)
+- [Contribution Guidelines](Contribution-Guidelines)
 - [Contact Information](#contact-information)
 
 ## Project Overview
