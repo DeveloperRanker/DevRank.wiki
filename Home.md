@@ -32,7 +32,7 @@ If you're new to DevRank and want to get involved, start with our [Getting Start
 
 We welcome contributions from the community! Please refer to our [Contribution Guidelines](Contribution_Guidelines) to learn how you can contribute to DevRank.
 
-## Contact
+## Contact Information
 
 For any questions, suggestions, or support, please reach out to:
 
