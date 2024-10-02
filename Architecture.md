@@ -114,6 +114,11 @@ The **PostgreSQL** database is designed to store and manage the following key en
 - **Ranks**: Developer ranking information based on verified achievements and badges.
 - **Evaluations**: Developer assessment data, including badge progress and completed tests.
 
+Below is the current database design diagram showing the relationships between these key entities:
+
+![Database Design Diagram](https://github.com/user-attachments/assets/309d528c-cb3d-4420-bb12-e1d5b59086be)
+
+
 As the platform grows, additional tables and relationships will be introduced, such as for tracking payments or more detailed search histories.
 
 ---
@@ -131,5 +136,3 @@ As the platform grows, additional tables and relationships will be introduced, s
 ---
 
 This page provides a solid overview of the current architectural decisions and future plans for DevRank. You can add it as the **Architecture** page in your GitHub Wiki by creating a new page and pasting this content.
-
-If you need further details or adjustments, let me know!
